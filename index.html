@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  
+  <title>Frontend Mentor | Weather app</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- 
+  
+
+  Switch to Imperial/Metric
+
+  Temperature
+
+  Celsius (°C)
+  Fahrenheit (°F)
+
+  Wind Speed
+
+  km/h
+  mph
+
+  Precipitation
+
+  Millimeters (mm)
+  Inches (in) -->
+  <header>
+    <img src="assets/images/logo.svg" alt="">
+    <button> <img src="assets/images/icon-units.svg" alt=""> Units <img src="assets/images/icon-dropdown.svg" alt=""></button>
+  </header>
+  <section class="name">
+    <h1>How's the sky looking today?</h1>
+    <div class="search">
+      <input type="text" placeholder="Search for a place">
+      <img class="simg" src="assets/images/icon-search.svg" alt="">
+      <button>Search</button>
+    </div>
+  </section>
+  <main>
+    <section class="Berlin">
+      <div class="box1">
+        <div class="date">
+          <h4>Berlin,Germany</h4>
+          <span>Tuesday,Aug 5,2025</span>
+        </div>
+        <div  class="gradus">
+          <img class="sun" width="100px" src="assets/images/icon-sunny.webp" alt="">
+          <p class="Celsius">20°</p>
+        </div>
+      </div>
+      <div class="box2">
+        <span style="font-size:13px;">Feels Like</span>
+        <br>
+        <span style="font-size:25px;">18°</span>
+      </div>
+      <div class="box3">
+        <span style="font-size:13px;">Humidity</span>
+        <br>
+        <span style="font-size:25px;">46%</span>
+      </div>
+      <div class="box4">
+        <span style="font-size:13px;">Wind</span>
+        <br>
+        <span style="font-size:25px;">14km/h</span>
+      </div>
+      <div class="box5">
+        <span style="font-size:13px;">Precipitation</span>
+        <br>
+        <span style="font-size:25px;">0mm</span>
+      </div>
+    </section>
+    <section class="column">
+      <div class="Hourly">
+        <h5>Hourly forecast</h5>
+        <button>Tuesday <img src="assets/images/icon-dropdown.svg" alt=""></button>
+      </div>
+      <div class="Pm1">
+        <div style="display: flex;align-items: center;">
+           <img width="40px" src="assets/images/icon-overcast.webp" alt="">
+           <span>3pm</span>
+        </div>
+        <span>20°</span>
+      </div>
+           <div class="Pm1">
+        <div style="display: flex; align-items: center;">
+           <img width="40px" src="assets/images/icon-partly-cloudy.webp" alt="">
+           <span>4pm</span>
+        </div>
+        <span>20°</span>
+      </div>
+           <div class="Pm1">
+        <div style="display: flex;align-items: center;">
+           <img width="40px" src="assets/images/icon-sunny.webp" alt="">
+           <span>5pm</span>
+        </div>
+        <span>20°</span>
+      </div>
+           <div class="Pm1">
+        <div style="display: flex;align-items: center;">
+           <img width="40px" src="assets/images/icon-overcast.webp" alt="">
+           <span>6pm</span>
+        </div>
+        <span>19°</span>
+      </div>
+           <div class="Pm1">
+        <div style="display: flex;align-items: center;">
+           <img width="40px" src="assets/images/icon-snow.webp" alt="">
+           <span>7pm</span>
+        </div>
+        <span>18°</span>
+      </div>
+           <div class="Pm1">
+        <div style="align-items: center;display: flex;">
+           <img width="40px" src="assets/images/icon-fog.webp" alt="">
+           <span>8pm</span>
+        </div>
+        <span>18°</span>
+      </div>
+           <div class="Pm1">
+        <div style="display: flex;align-items: center;">
+           <img width="40px" src="assets/images/icon-snow.webp" alt="">
+           <span>9pm</span>
+        </div>
+        <span>17°</span>
+      </div>
+           <div class="Pm1">
+        <div style="display: flex;align-items: center;">
+           <img width="40px" src="assets/images/icon-overcast.webp" alt="">
+           <span>10pm</span>
+        </div>
+        <span>17°</span>
+      </div>
+    </section>
+    <h6 style="color: white; font-size: 20px;margin-top:-300px;margin-left:-270px;">Daily Forecast</h6>
+    <footer>
+      
+      <div class="month">
+        <div style="display: flex;flex-direction: column;align-items: center;">
+          <span>Tue</span>
+          <img width="56px" src="assets/images/icon-rain.webp" alt="">
+        </div>
+        <div>
+          <span>20°</span>
+          <span>14°</span>
+        </div>
+      </div>
+       <div class="month">
+        <div style="display: flex;flex-direction: column;align-items: center;">
+          <span>Wed</span>
+          <img width="56px" src="assets/images/icon-drizzle.webp" alt="">
+        </div>
+        <div>
+          <span>21°</span>
+          <span>25°</span>
+        </div>
+      </div>
+       <div class="month">
+        <div style="display: flex;flex-direction: column;align-items: center;">
+          <span>Thu</span>
+          <img width="56px" src="assets/images/icon-sunny.webp" alt="">
+        </div>
+        <div>
+          <span>24°</span>
+          <span>14°</span>
+        </div>
+      </div>
+       <div class="month">
+        <div style="display: flex;flex-direction: column;align-items: center;">
+          <span>Fri</span>
+          <img width="56px" src="assets/images/icon-partly-cloudy.webp" alt="">
+        </div>
+        <div>
+          <span>25°</span>
+          <span>13°</span>
+        </div>
+      </div>
+       <div class="month">
+        <div style="display: flex;flex-direction: column;align-items: center;">
+          <span>Sat</span>
+          <img width="56px" src="assets/images/icon-storm.webp" alt="">
+        </div>
+        <div>
+          <span>21°</span>
+          <span>15°</span>
+        </div>
+      </div>
+       <div class="month">
+        <div style="display: flex;flex-direction: column;align-items: center;" >
+          <span>Sun</span>
+          <img width="56px" src="assets/images/icon-snow.webp" alt="">
+        </div>
+        <div>
+          <span>25°</span>
+          <span>16°</span>
+        </div>
+      </div>
+       <div class="month">
+        <div style="display: flex;flex-direction: column;align-items: center;">
+          <span>Mon</span>
+          <img width="56px" src="assets/images/icon-fog.webp" alt="">
+        </div>
+        <div>
+          <span>24°</span>
+          <span>15°</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
